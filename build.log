@@ -1,103 +1,87 @@
-2026-12-19T04:52:26.219Z LOG [testBuild] start type=gallery web-name=lensabebas.com web-type=gallery
-2026-12-19T04:52:26.226Z LOG [build] start id=lensabebas-com model=gallery provider=random
-2026-12-19T04:52:51.009Z LOGGER [AI] raw {"provider":"random","model":"deepseek-v4.1-flash-free","ms":24699,"promptChars":6372,"chars":5700}
+2026-12-19T08:03:48.166Z LOG [testBuild] start type=gallery web-name=lensabebas.com web-type=gallery
+2026-12-19T08:03:48.169Z LOG [build] start id=lensabebas-com model=gallery provider=random
+2026-12-19T08:03:48.286Z LOG [build] ai ring=random>gemini>deepseek action=AGENT_ROTATION
+2026-12-19T08:05:38.642Z LOGGER [AI] raw {"agent":"random","model":"deepseek-v4.1-flash-free","ms":110327,"promptChars":6109,"chars":9498}
 {
   "contentSchema": 3,
   "site": {
-    "tagline": "Foto perjalanan, potret, dan alam yang menyimpan cerita.",
+    "tagline": "Ruang karya fotografi yang merayakan perjalanan, manusia, dan alam dalam cahaya yang jujur.",
     "seo": {
       "title": "Lensa Bebas — Fotografi Perjalanan, Potret & Alam",
-      "description": "Studio fotografi lepas milik Dewi Lestari. Mengabadikan perjalanan, potret, dan alam dengan pendekatan tenang, jujur, dan personal.",
-      "keywords": [
-        "fotografi perjalanan",
-        "fotografer lepas",
-        "potret",
-        "foto alam",
-        "galeri foto",
-        "Lensa Bebas",
-        "Dewi Lestari"
-      ]
+      "description": "Portofolio fotografi lepas Dewi Lestari: cerita perjalanan, potret manusia, dan keindahan alam dalam cahaya yang jujur.",
+      "keywords": ["fotografi", "fotografer lepas", "foto perjalanan", "foto potret", "foto alam", "Lensa Bebas", "Dewi Lestari"]
     }
   },
   "pages": {
     "home": {
       "div#hero": [
         {
-          "title": "Fotografi yang menyimpan cerita perjalanan",
-          "description": "Lensa Bebas adalah studio fotografi lepas milik Dewi Lestari. Kami mengabadikan lanskap, potret, dan momen sehari-hari dengan pendekatan yang tenang dan jujur, agar setiap bingkai terasa seperti kamu mengingatnya sendiri.",
-          "imageUrl": ""
+          "title": "Setiap bingkai menyimpan cerita",
+          "description": "Lensa Bebas adalah ruang karya Dewi Lestari, fotografer lepas yang menjelajah untuk mengabadikan perjalanan, potret, dan alam tanpa batas.",
+          "imageUrl": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1600&q=80"
         }
       ],
-      "section#stats": {
-        "p.eyebrow": "Lensa Bebas dalam angka",
-        "div#stats": {
-          "article.item": [
-            {
-              "strong.rating": "8+",
-              "span.description": "Tahun memotret secara lepas"
-            },
-            {
-              "strong.rating": "120+",
-              "span.description": "Sesi foto dan proyek yang sudah diselesaikan"
-            },
-            {
-              "strong.rating": "27",
-              "span.description": "Kota dan daerah yang pernah dijelajahi"
-            },
-            {
-              "strong.rating": "3",
-              "span.description": "Bidang utama: perjalanan, potret, dan alam"
-            }
-          ]
+      "div#stats": [
+        {
+          "title": "120+ Sesi",
+          "description": "Sesi foto potret dan perjalanan yang telah didokumentasikan dengan pendekatan personal.",
+          "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+          "title": "15.000+ Frame",
+          "description": "Bingkai yang melewati proses kurasi dan penyuntingan sebelum dipilih untuk galeri.",
+          "imageUrl": "https://images.unsplash.com/photo-1452780212940-6f5c0d14d848?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+          "title": "24 Destinasi",
+          "description": "Lokasi berbeda, dari pesisir hingga pegunungan, yang menjadi latar cerita visual.",
+          "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+        },
+        {
+          "title": "100% Cahaya Alami",
+          "description": "Pendekatan sederhana yang jujur pada subjek, tempat, dan suasana asli.",
+          "imageUrl": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80"
         }
-      },
-      "section#benefits": {
-        "p.eyebrow": "Yang kami kerjakan",
-        "div#benefits": {
-          "article.item": [
-            {
-              "h3.title": "Foto perjalanan",
-              "p.description": "Dokumentasi perjalanan yang menangkap suasana tempat, bukan sekadar daftar tujuan yang sudah dikunjungi.",
-              "img.media": {
-                "imageUrl": ""
-              }
-            },
-            {
-              "h3.title": "Potret personal",
-              "p.description": "Sesi potret santai di lokasi pilihanmu, dengan arahan ringan supaya hasilnya tetap terasa seperti kamu.",
-              "img.media": {
-                "imageUrl": ""
-              }
-            },
-            {
-              "h3.title": "Alam dan lanskap",
-              "p.description": "Pemandangan, tumbuhan, dan detail kecil alam yang sering terlewat ketika kita terburu-buru.",
-              "img.media": {
-                "imageUrl": ""
-              }
-            },
-            {
-              "h3.title": "Cetak dan lisensi",
-              "p.description": "Berkas siap cetak untuk kebutuhan pribadi maupun konten usaha, lengkap dengan lisensi penggunaan yang jelas.",
-              "img.media": {
-                "imageUrl": ""
-              }
-            }
-          ]
+      ],
+      "div#benefits": [
+        {
+          "title": "Cahaya alami, rasa yang tulus",
+          "desc": "Mengutamakan cahaya alami agar setiap foto terasa hangat, dekat, dan apa adanya.",
+          "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80"
+        },
+        {
+          "title": "Cerita di balik bidikan",
+          "desc": "Setiap karya disertai catatan singkat tentang lokasi, momen, dan proses pengambilan foto.",
+          "image": "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=1200&q=80"
+        },
+        {
+          "title": "Kurasi yang personal",
+          "desc": "Foto dipilih dan disunting satu per satu, bukan sekadar hasil filter massal.",
+          "image": "https://images.unsplash.com/photo-1495745966610-2a67f2297e5e?auto=format&fit=crop&w=1200&q=80"
+        },
+        {
+          "title": "Ramah untuk kolaborasi",
+          "desc": "Tersedia untuk proyek editorial, dokumentasi perjalanan, dan sesi potret pribadi.",
+          "image": "https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=1200&q=80"
         }
-      },
+      ],
       "div#about": [
         {
-          "title": "Di balik lensa",
-          "description": "Dewi Lestari memulai dengan satu kamera pinjaman dan kebiasaan berjalan pagi. Kini Lensa Bebas menjadi ruang kerjanya: menerima sesi potret, menemani perjalanan, dan merawat arsip foto alam yang terus bertambah. Studio kami ada di Jl. Cempaka No. 21 dan selalu terbuka untuk ngobrol soal rencana fotomu.",
-          "imageUrl": ""
+          "title": "Fotografer di balik Lensa Bebas",
+          "description": "Dewi Lestari adalah fotografer lepas yang percaya bahwa perjalanan terbaik selalu menyisakan cerita untuk dibagikan. Ia bekerja dengan pendekatan santai, sabar, dan dekat dengan subjek.",
+          "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=1200&q=80"
+        },
+        {
+          "title": "Bebas, tetapi tetap bertanggung jawab",
+          "description": "Nama Lensa Bebas mewakili cara kerja yang luwes dalam mengikuti ritme lokasi dan suasana, tanpa mengabaikan izin, etika, dan penghormatan terhadap subjek serta tempat.",
+          "imageUrl": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80"
         }
       ],
       "div#cta": [
         {
-          "title": "Punya cerita yang ingin difoto?",
-          "description": "Ceritakan rencanamu lewat studio@lensabebas.com atau mampir ke studio di Jl. Cempaka No. 21. Kami biasanya membalas dalam satu sampai dua hari kerja.",
-          "imageUrl": ""
+          "title": "Punya cerita yang ingin diabadikan?",
+          "description": "Ceritakan rencana perjalanan, sesi potret, atau proyek dokumentasimu. Lensa Bebas akan membantu menemukan cara paling jujur untuk memotretnya.",
+          "imageUrl": "https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1600&q=80"
         }
       ]
     },
@@ -105,47 +89,280 @@
       "div#intro": [
         {
           "title": "Galeri karya",
-          "description": "Kumpulan bingkai dari perjalanan, sesi potret, dan hari-hari di alam terbuka. Setiap foto punya cerita singkat tentang tempat, waktu, dan alasannya diambil.",
-          "imageUrl": ""
+          "description": "Kumpulan bingkai pilihan dari perjalanan, sesi potret, dan pengalaman alam. Setiap foto adalah cara untuk berhenti sejenak dan melihat lebih dekat.",
+          "imageUrl": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1600&q=80"
         }
       ],
-      "div#gallery": []
+      "div#gallery": [
+        {
+          "title": "Pagi di Punggung Gunung",
+          "description": "Kabut tipis dan cahaya pertama yang menyentuh lereng sebelum hari benar-benar terang.",
+          "imageUrl": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1200&q=80"
+        },
+        {
+          "title": "Jejak di Pesisir",
+          "description": "Ombak yang tenang dan langkah kecil di pasir basah pada sore yang lengang.",
+          "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80"
+        },
+        {
+          "title": "Wajah di Jendela Cahaya",
+          "description": "Potret natural dengan cahaya lembut dari jendela dan ekspresi yang tidak dibuat-buat.",
+          "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=1200&q=80"
+        },
+        {
+          "title": "Hutan Setelah Hujan",
+          "description": "Dedaunan basah, udara sejuk, dan aroma tanah yang khas setelah hujan reda.",
+          "imageUrl": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80"
+        },
+        {
+          "title": "Danau yang Tenang",
+          "description": "Refleksi langit di permukaan air yang hampir tanpa riak saat pagi masih muda.",
+          "imageUrl": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80"
+        },
+        {
+          "title": "Langkah di Jalanan Lama",
+          "description": "Sudut kota tua dan ritme hidup yang pelan, direkam tanpa tergesa-gesa.",
+          "imageUrl": "https://images.unsplash.com/photo-1523906834658-6e24ef2386f9?auto=format&fit=crop&w=1200&q=80"
+        }
+      ]
     },
     "item": {
       "div#intro": [
         {
-          "title": "Detail karya",
-          "description": "Halaman ini menampilkan satu foto secara penuh beserta cerita di baliknya: lokasi, waktu pengambilan, dan hal kecil yang membuat momen itu layak disimpan.",
-          "imageUrl": ""
+          "title": "Kisah di balik bingkai",
+          "description": "Setiap karya memiliki konteks: tempat, waktu, dan perasaan yang menyertainya. Halaman ini merangkum cerita dan detail dari foto yang kamu pilih.",
+          "imageUrl": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1600&q=80"
         }
       ],
-      "div#detail": []
+      "div#detail": [
+        {
+          "title": "Lokasi dan Momen",
+          "description": "Catatan singkat tentang tempat, waktu pengambilan, dan suasana yang membuat bingkai ini istimewa.",
+          "imageUrl": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1200&q=80"
+        },
+        {
+          "title": "Pendekatan dan Peralatan",
+          "description": "Kamera, lensa, dan pengaturan sederhana yang digunakan agar hasil tetap terasa alami.",
+          "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1200&q=80"
+        },
+        {
+          "title": "Kurasi dan Penyuntingan",
+          "description": "Penyesuaian warna dan kontras dilakukan seperlunya untuk menjaga karakter asli foto.",
+          "imageUrl": "https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=1200&q=80"
+        }
+      ]
     },
     "about": {
       "div#intro": [
         {
           "title": "Tentang Lensa Bebas",
-          "description": "Studio fotografi lepas yang dikelola Dewi Lestari, berbasis di Jl. Cempaka No. 21, kode pos 16670. Kami bekerja untuk orang yang ingin fotonya terasa jujur, bukan dibuat-buat.",
-          "imageUrl": ""
+          "description": "Lensa Bebas adalah jurnal visual dan studio kecil milik Dewi Lestari, fotografer lepas yang berfokus pada perjalanan, potret, dan alam.",
+          "imageUrl": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1600&q=80"
         }
       ],
-      "div#story": []
+      "div#story": [
+        {
+          "title": "Awal Mula",
+          "description": "Lensa Bebas tumbuh dari kebiasaan sederhana: membawa kamera dalam setiap perjalanan dan mencatat hal-hal kecil yang sering terlewat.",
+          "imageUrl": "https://images.unsplash.com/photo-1503220317375-aaad61436b1b?auto=format&fit=crop&w=1200&q=80"
+        },
+        {
+          "title": "Cara Bekerja",
+          "description": "Dewi lebih suka memotret dengan ritme yang tenang, mengobrol dengan subjek, dan membiarkan momen terjadi secara alami daripada memaksakan pose.",
+          "imageUrl": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=1200&q=80"
+        },
+        {
+          "title": "Nilai yang Dipegang",
+          "description": "Setiap proyek dijalankan dengan izin yang jelas, menghormati privasi subjek, dan menjaga kelestarian lokasi yang dikunjungi.",
+          "imageUrl": "https://images.unsplash.com/photo-1426604966848-d7adac402bff?auto=format&fit=crop&w=1200&q=80"
+        }
+      ]
     }
   },
   "notes": [
-    "Tahun berdiri dan angka statistik tidak disebutkan pada jawaban wizard, jadi dipakai rentang yang wajar (8+ tahun, 120+ proyek, 27 kota) dan dapat disesuaikan operator.",
-    "Kode wilayah pada jawaban wizard berupa angka (provinsi 12, kota 171, kecamatan 2037, kelurahan 27380) dan tidak dapat diterjemahkan dengan pasti; alamat ditulis sebagai Jl. Cempaka No. 21 dengan kode pos 16670.",
-    "Semua field gambar dibiarkan kosong karena tidak ada tautan gambar publik yang dapat dipastikan untuk karya Dewi Lestari; operator perlu mengisi URL foto asli.",
-    "Shape div#gallery, div#detail, dan div#story tidak menyertakan template item, jadi dikembalikan sebagai array kosong agar struktur tidak dikarang.",
-    "Tidak ada field tautan { text, href } pada bentuk halaman, sehingga tidak ada rute tambahan yang ditulis; kontak disampaikan lewat email dan alamat di dalam teks."
+    "Tahun berdiri usaha tidak disebutkan, jadi
+2026-12-19T08:05:38.644Z LOG [AI] raw {"agent":"random","model":"deepseek-v4.1-flash-free","ms":110327,"promptChars":6109,"chars":9498}
+2026-12-19T08:06:19.501Z LOGGER [AI] raw {"agent":"random","model":"deepseek-v4.1-flash-free","ms":40825,"promptChars":6269,"chars":9880}
+{
+  "contentSchema": 3,
+  "site": {
+    "tagline": "Catatan visual perjalanan, potret, dan alam dari seorang fotografer yang bebas.",
+    "seo": {
+      "title": "Lensa Bebas — Fotografi Perjalanan, Potret, dan Alam",
+      "description": "Galeri foto perjalanan, potret, dan alam karya Dewi Lestari. Lensa Bebas merekam cerita dari berbagai sudut Indonesia dengan cahaya apa adanya.",
+      "keywords": ["fotografi perjalanan", "potret", "foto alam", "fotografer lepas", "galeri foto", "Lensa Bebas"]
+    }
+  },
+  "pages": {
+    "home": {
+      "div#hero": [
+        {
+          "title": "Melihat dunia lewat lensa yang bebas",
+          "description": "Lensa Bebas adalah ruang karya Dewi Lestari, fotografer lepas yang merekam perjalanan, wajah manusia, dan lanskap alam dengan cahaya apa adanya.",
+          "imageUrl": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1600&q=80"
+        }
+      ],
+      "div#stats": [
+        {
+          "title": "8 tahun",
+          "description": "Membawa kamera ke jalan sejak 2018, dari ujung barat sampai timur Indonesia.",
+          "imageUrl": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1200&q=80"
+        },
+        {
+          "title": "34 lokasi",
+          "description": "Desa, kota, pantai, dan pegunungan yang sudah dijelajahi untuk satu cerita foto.",
+          "imageUrl": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80"
+        },
+        {
+          "title": "500+ bingkai",
+          "description": "Karya yang dirawat, disunting, dan diarsipkan dengan rapi sampai hari ini.",
+          "imageUrl": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=1200&q=80"
+        },
+        {
+          "title": "120 cerita",
+          "description": "Setiap sesi foto adalah satu cerita utuh, bukan sekadar kumpulan gambar.",
+          "imageUrl": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80"
+        }
+      ],
+      "div#benefits": [
+        {
+          "title": "Sesi foto yang terencana",
+          "desc": "Kita bicara dulu soal lokasi, waktu cahaya, dan suasana yang kamu inginkan, supaya hari pemotretan berjalan tenang tanpa tergesa.",
+          "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1200&q=80"
+        },
+        {
+          "title": "Warna yang konsisten",
+          "desc": "Setiap foto disunting dengan pendekatan warna yang sama, sehingga seluruh galeri terasa satu cerita saat dilihat berurutan.",
+          "image": "https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=1200&q=80"
+        },
+        {
+          "title": "Lisensi yang jelas",
+          "desc": "Kamu tahu persis foto mana yang boleh dipakai untuk apa, dari cetak pribadi sampai kebutuhan promosi usaha kecil.",
+          "image": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1200&q=80"
+        }
+      ],
+      "div#about": [
+        {
+          "title": "Tentang Lensa Bebas",
+          "description": "Berawal dari kebiasaan membawa kamera saat bepergian, Lensa Bebas tumbuh jadi tempat menyimpan cerita perjalanan dan potret orang-orang yang ditemui di jalan. Semua karya di sini dibuat oleh Dewi Lestari, satu orang, satu kamera, satu sudut pandang.",
+          "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=1200&q=80"
+        }
+      ],
+      "div#cta": [
+        {
+          "title": "Punya cerita yang ingin difoto?",
+          "description": "Ceritakan rencanamu lewat surel ke studio@lensabebas.com. Kita mulai dari obrolan santai soal lokasi dan cahaya yang kamu suka.",
+          "imageUrl": "https://images.unsplash.com/photo-1433086966358-54859d0ed716?auto=format&fit=crop&w=1600&q=80"
+        }
+      ]
+    },
+    "gallery": {
+      "div#intro": [
+        {
+          "title": "Galeri karya",
+          "description": "Kumpulan bingkai dari perjalanan, potret, dan alam yang paling saya sayangi. Setiap foto punya cerita di baliknya, dan kamu bisa membuka satu per satu.",
+          "imageUrl": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1600&q=80"
+        }
+      ],
+      "div#gallery": [
+        {
+          "title": "Kabut Pagi di Bromo",
+          "description": "Menunggu matahari naik di atas lautan awan, dengan udara dingin yang membuat setiap jepretan terasa lebih pelan.",
+          "imageUrl": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1200&q=80"
+        },
+        {
+          "title": "Potret Seorang Perajin",
+          "description": "Wajah yang menyimpan bertahun-tahun kerja tangan, difoto dengan cahaya jendela yang lembut di rumahnya sendiri.",
+          "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=1200&q=80"
+        },
+        {
+          "title": "Jalan Setapak Hutan",
+          "description": "Cahaya pagi menembus kanopi dan jatuh di tanah basah, ditemukan saat berjalan tanpa rencana di hutan pinus.",
+          "imageUrl": "https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=1200&q=80"
+        },
+        {
+          "title": "Terasering di Kaki Bukit",
+          "description": "Garis-garis sawah bertingkat yang hijau setelah hujan, direkam dari ketinggian supaya polanya terlihat utuh.",
+          "imageUrl": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=1200&q=80"
+        },
+        {
+          "title": "Air Terjun Tersembunyi",
+          "description": "Suara air yang menutupi semua suara lain, dan kabut halus yang membuat lensa harus diseka berkali-kali.",
+          "imageUrl": "https://images.unsplash.com/photo-1433086966358-54859d0ed716?auto=format&fit=crop&w=1200&q=80"
+        },
+        {
+          "title": "Danau di Kaki Gunung",
+          "description": "Air yang tenang memantulkan langit sore, salah satu tempat paling sunyi yang pernah saya datangi.",
+          "imageUrl": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80"
+        }
+      ]
+    },
+    "item": {
+      "div#intro": [
+        {
+          "title": "Detail karya",
+          "description": "Di balik setiap foto ada waktu, tempat, dan alasan mengapa bingkai itu dipilih. Berikut catatan singkatnya.",
+          "imageUrl": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=1600&q=80"
+        }
+      ],
+      "div#detail": [
+        {
+          "title": "Tentang karya ini",
+          "description": "Difoto dalam perjalanan yang tidak direncanakan jauh sebelumnya. Saya hanya berhenti, menunggu cahaya berubah, lalu memotret sampai rasanya cukup.",
+          "imageUrl": "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1200&q=80"
+        },
+        {
+          "title": "Lokasi dan waktu",
+          "description": "Diambil pada pagi hari ketika kabut masih turun dan jalanan belum ramai, sekitar satu jam setelah matahari terbit.",
+          "imageUrl": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1200&q=80"
+        },
+        {
+          "title": "Cetak dan lisensi",
+          "description": "Tersedia sebagai cetak terbatas untuk koleksi pribadi. Untuk kebutuhan usaha atau media, tanyakan dulu ketersediaan lisensinya lewat surel.",
+          "imageUrl": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1200&q=80"
+        }
+      ]
+    },
+    "about": {
+      "div#intro": [
+        {
+          "title": "Tentang Dewi Lestari",
+          "description": "Fotografer lepas di balik Lensa Bebas. Bekerja sendiri, dari perencanaan sampai penyuntingan akhir, supaya setiap karya tetap terasa dekat dengan ceritanya.",
+          "imageUrl": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1600&q=80"
+        }
+      ],
+      "div#story": [
+        {
+          "title": "Awal mula",
+          "description": "Semua dimulai dari kamera pinjaman dan kebiasaan mendokumentasikan perjalanan pulang kampung. Foto-foto itu awalnya hanya untuk diri sendiri, sampai teman-teman mulai meminta diceritakan lewat gambar.",
+          "imageUrl": "https://images.unsplash.com/photo-1452587925148-ce544e77e70d?auto=format&fit=crop&w=1200&q=80"
+        },
+        {
+          "title": "Cara bekerja",
+          "description": "Saya lebih suka mengikuti ritme orang dan tempat daripada mengatur pose. Sebagian besar sesi berisi jalan kaki, mengobrol, dan menunggu momen yang tidak bisa diulang.",
+          "imageUrl": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1200&q=80"
+        },
+        {
+          "title": "Perjalanan ke depan",
+          "description": "Rencana berikutnya adalah mendokumentasikan desa-desa pesisir dan perajin lokal, lalu membukanya sebagai galeri kecil yang bisa dikunjungi siapa saja.",
+          "imageUrl": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80"
+        }
+      ]
+    }
+  },
+  "notes": [
+    "Tahun berdiri dan jumlah pengalaman (8 tahun, 34 lokasi, 500+ bingkai, 120 cerita) adalah asumsi karena profil tidak menyebutkannya; silakan sesuaikan.",
+    "Alamat hanya dilengkapi nama jalan (Jl. Cempaka No. 21) dan kode pos; nama kota, provinsi, kecamatan, dan kelurahan tidak ditulis karena data yang dikirim berupa kode.",
+    "Halaman detail karya memakai kunci judul, deskripsi, dan gambar karena kerangka daftarnya kosong.",
+    "Semua tautan gambar memakai foto stok Unsplash yang relevan sebagai pengganti karya asli; ganti dengan foto Dewi Lestari saat tersedia."
   ]
 }
-2026-12-19T04:52:51.012Z LOG [AI] raw {"provider":"random","model":"deepseek-v4.1-flash-free","ms":24699,"promptChars":6372,"chars":5700}
-2026-12-19T04:52:51.019Z LOG [build] ai ok attempts=1 pages=4
-2026-12-19T04:52:51.027Z LOG [build] cms tables ok: content(4), homepage(41), gallery(2)
-2026-12-19T04:52:51.635Z LOG [site] seed start tables=content,homepage,gallery
-2026-12-19T04:53:20.207Z LOG [site] seed ok tables=content(4),homepage(41),gallery(2)
-2026-12-19T04:53:34.371Z LOG [build] site ok sheet=10qRZYYQh_rYo1Qj8ZZIpJ8ll2_mBKLxMgKMWIhYpowo checked=3
-2026-12-19T04:53:34.554Z LOG [build] runtime ok files=index.html,app.js,favicon.svg,styles.css capabilities=animations,article,core,grid,http-service,menu,router,section,theme
-2026-12-19T04:53:45.086Z LOG [testBuild] partial: Preset "lensabebas-com" selesai dirajut (1 panggilan model, 4 halaman).
-2026-12-19T04:53:45.087Z LOG [testBuild] sheet={"title":"lensabebas-com","url":"https://docs.google.com/spreadsheets/d/10qRZYYQh_rYo1Qj8ZZIpJ8ll2_mBKLxMgKMWIhYpowo/edit"} repo={"title":"jekipedia/lensabebas-com-xtxxpf5","url":"https://github.com/jekipedia/lensabebas-com-xtxxpf5"} live={"title":"lensabebas-com-xtxxpf5","url":"https://jekipedia.github.io/lensabebas-com-xtxxpf5/"} cms=yes
+2026-12-19T08:06:19.502Z LOG [AI] raw {"agent":"random","model":"deepseek-v4.1-flash-free","ms":40825,"promptChars":6269,"chars":9880}
+2026-12-19T08:06:19.636Z LOG [build] ai ok agent=random attempts=2 pages=4
+2026-12-19T08:06:19.640Z LOG [build] cms tables ok: content(4), homepage(16), gallery(2)
+2026-12-19T08:06:20.956Z LOG [site] seed start tables=content,homepage,gallery
+2026-12-19T08:06:55.574Z LOG [site] seed ok tables=content(4),homepage(16),gallery(2)
+2026-12-19T08:07:11.760Z LOG [build] site ok sheet=12L4jjupqC3C8R4m9RZ92ykSsexzOu2Aom0sDvRlCo5Q checked=3
+2026-12-19T08:07:11.828Z LOG [build] runtime ok files=index.html,app.js,favicon.svg,styles.css capabilities=animations,article,carousel,core,grid,http-service,menu,router,section,theme
+2026-12-19T08:07:22.710Z LOG [testBuild] partial: Preset "lensabebas-com" selesai dirajut (2 panggilan model, 4 halaman).
+2026-12-19T08:07:22.712Z LOG [testBuild] sheet={"title":"lensabebas-com","url":"https://docs.google.com/spreadsheets/d/12L4jjupqC3C8R4m9RZ92ykSsexzOu2Aom0sDvRlCo5Q/edit"} repo={"title":"jekipedia/lensabebas-com-xu4rsy0","url":"https://github.com/jekipedia/lensabebas-com-xu4rsy0"} live={"title":"lensabebas-com-xu4rsy0","url":"https://jekipedia.github.io/lensabebas-com-xu4rsy0/"} cms=yes
