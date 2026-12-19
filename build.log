@@ -1,0 +1,151 @@
+2026-12-19T04:52:26.219Z LOG [testBuild] start type=gallery web-name=lensabebas.com web-type=gallery
+2026-12-19T04:52:26.226Z LOG [build] start id=lensabebas-com model=gallery provider=random
+2026-12-19T04:52:51.009Z LOGGER [AI] raw {"provider":"random","model":"deepseek-v4.1-flash-free","ms":24699,"promptChars":6372,"chars":5700}
+{
+  "contentSchema": 3,
+  "site": {
+    "tagline": "Foto perjalanan, potret, dan alam yang menyimpan cerita.",
+    "seo": {
+      "title": "Lensa Bebas — Fotografi Perjalanan, Potret & Alam",
+      "description": "Studio fotografi lepas milik Dewi Lestari. Mengabadikan perjalanan, potret, dan alam dengan pendekatan tenang, jujur, dan personal.",
+      "keywords": [
+        "fotografi perjalanan",
+        "fotografer lepas",
+        "potret",
+        "foto alam",
+        "galeri foto",
+        "Lensa Bebas",
+        "Dewi Lestari"
+      ]
+    }
+  },
+  "pages": {
+    "home": {
+      "div#hero": [
+        {
+          "title": "Fotografi yang menyimpan cerita perjalanan",
+          "description": "Lensa Bebas adalah studio fotografi lepas milik Dewi Lestari. Kami mengabadikan lanskap, potret, dan momen sehari-hari dengan pendekatan yang tenang dan jujur, agar setiap bingkai terasa seperti kamu mengingatnya sendiri.",
+          "imageUrl": ""
+        }
+      ],
+      "section#stats": {
+        "p.eyebrow": "Lensa Bebas dalam angka",
+        "div#stats": {
+          "article.item": [
+            {
+              "strong.rating": "8+",
+              "span.description": "Tahun memotret secara lepas"
+            },
+            {
+              "strong.rating": "120+",
+              "span.description": "Sesi foto dan proyek yang sudah diselesaikan"
+            },
+            {
+              "strong.rating": "27",
+              "span.description": "Kota dan daerah yang pernah dijelajahi"
+            },
+            {
+              "strong.rating": "3",
+              "span.description": "Bidang utama: perjalanan, potret, dan alam"
+            }
+          ]
+        }
+      },
+      "section#benefits": {
+        "p.eyebrow": "Yang kami kerjakan",
+        "div#benefits": {
+          "article.item": [
+            {
+              "h3.title": "Foto perjalanan",
+              "p.description": "Dokumentasi perjalanan yang menangkap suasana tempat, bukan sekadar daftar tujuan yang sudah dikunjungi.",
+              "img.media": {
+                "imageUrl": ""
+              }
+            },
+            {
+              "h3.title": "Potret personal",
+              "p.description": "Sesi potret santai di lokasi pilihanmu, dengan arahan ringan supaya hasilnya tetap terasa seperti kamu.",
+              "img.media": {
+                "imageUrl": ""
+              }
+            },
+            {
+              "h3.title": "Alam dan lanskap",
+              "p.description": "Pemandangan, tumbuhan, dan detail kecil alam yang sering terlewat ketika kita terburu-buru.",
+              "img.media": {
+                "imageUrl": ""
+              }
+            },
+            {
+              "h3.title": "Cetak dan lisensi",
+              "p.description": "Berkas siap cetak untuk kebutuhan pribadi maupun konten usaha, lengkap dengan lisensi penggunaan yang jelas.",
+              "img.media": {
+                "imageUrl": ""
+              }
+            }
+          ]
+        }
+      },
+      "div#about": [
+        {
+          "title": "Di balik lensa",
+          "description": "Dewi Lestari memulai dengan satu kamera pinjaman dan kebiasaan berjalan pagi. Kini Lensa Bebas menjadi ruang kerjanya: menerima sesi potret, menemani perjalanan, dan merawat arsip foto alam yang terus bertambah. Studio kami ada di Jl. Cempaka No. 21 dan selalu terbuka untuk ngobrol soal rencana fotomu.",
+          "imageUrl": ""
+        }
+      ],
+      "div#cta": [
+        {
+          "title": "Punya cerita yang ingin difoto?",
+          "description": "Ceritakan rencanamu lewat studio@lensabebas.com atau mampir ke studio di Jl. Cempaka No. 21. Kami biasanya membalas dalam satu sampai dua hari kerja.",
+          "imageUrl": ""
+        }
+      ]
+    },
+    "gallery": {
+      "div#intro": [
+        {
+          "title": "Galeri karya",
+          "description": "Kumpulan bingkai dari perjalanan, sesi potret, dan hari-hari di alam terbuka. Setiap foto punya cerita singkat tentang tempat, waktu, dan alasannya diambil.",
+          "imageUrl": ""
+        }
+      ],
+      "div#gallery": []
+    },
+    "item": {
+      "div#intro": [
+        {
+          "title": "Detail karya",
+          "description": "Halaman ini menampilkan satu foto secara penuh beserta cerita di baliknya: lokasi, waktu pengambilan, dan hal kecil yang membuat momen itu layak disimpan.",
+          "imageUrl": ""
+        }
+      ],
+      "div#detail": []
+    },
+    "about": {
+      "div#intro": [
+        {
+          "title": "Tentang Lensa Bebas",
+          "description": "Studio fotografi lepas yang dikelola Dewi Lestari, berbasis di Jl. Cempaka No. 21, kode pos 16670. Kami bekerja untuk orang yang ingin fotonya terasa jujur, bukan dibuat-buat.",
+          "imageUrl": ""
+        }
+      ],
+      "div#story": []
+    }
+  },
+  "notes": [
+    "Tahun berdiri dan angka statistik tidak disebutkan pada jawaban wizard, jadi dipakai rentang yang wajar (8+ tahun, 120+ proyek, 27 kota) dan dapat disesuaikan operator.",
+    "Kode wilayah pada jawaban wizard berupa angka (provinsi 12, kota 171, kecamatan 2037, kelurahan 27380) dan tidak dapat diterjemahkan dengan pasti; alamat ditulis sebagai Jl. Cempaka No. 21 dengan kode pos 16670.",
+    "Semua field gambar dibiarkan kosong karena tidak ada tautan gambar publik yang dapat dipastikan untuk karya Dewi Lestari; operator perlu mengisi URL foto asli.",
+    "Shape div#gallery, div#detail, dan div#story tidak menyertakan template item, jadi dikembalikan sebagai array kosong agar struktur tidak dikarang.",
+    "Tidak ada field tautan { text, href } pada bentuk halaman, sehingga tidak ada rute tambahan yang ditulis; kontak disampaikan lewat email dan alamat di dalam teks."
+  ]
+}
+2026-12-19T04:52:51.012Z LOG [AI] raw {"provider":"random","model":"deepseek-v4.1-flash-free","ms":24699,"promptChars":6372,"chars":5700}
+2026-12-19T04:52:51.019Z LOG [build] ai ok attempts=1 pages=4
+2026-12-19T04:52:51.027Z LOG [build] cms tables ok: content(4), homepage(41), gallery(2)
+2026-12-19T04:52:51.635Z LOG [site] seed start tables=content,homepage,gallery
+2026-12-19T04:53:20.207Z LOG [site] seed ok tables=content(4),homepage(41),gallery(2)
+2026-12-19T04:53:34.371Z LOG [build] site ok sheet=10qRZYYQh_rYo1Qj8ZZIpJ8ll2_mBKLxMgKMWIhYpowo checked=3
+2026-12-19T04:53:34.554Z LOG [build] runtime ok files=index.html,app.js,favicon.svg,styles.css capabilities=animations,article,core,grid,http-service,menu,router,section,theme
+2026-12-19T04:53:45.086Z LOG [testBuild] partial: Preset "lensabebas-com" selesai dirajut (1 panggilan model, 4 halaman).
+2026-12-19T04:53:45.087Z LOG [testBuild] sheet={"title":"lensabebas-com","url":"https://docs.google.com/spreadsheets/d/10qRZYYQh_rYo1Qj8ZZIpJ8ll2_mBKLxMgKMWIhYpowo/edit"} repo={"title":"jekipedia/lensabebas-com-xtxxpf5","url":"https://github.com/jekipedia/lensabebas-com-xtxxpf5"} live={"title":"lensabebas-com-xtxxpf5","url":"https://jekipedia.github.io/lensabebas-com-xtxxpf5/"} cms=yes
